@@ -27,7 +27,7 @@ private:
 ```
 
 Este checkbox, cuya estado de activación está ligada al booleano, posibilita activar la funcionalidad del método `void recolor_image()`.
-Este método, recorre cada píxel del pixmap (convertido previamente a imagen) y extrae su color (`QImage.pixelColor(int x, int y)`), permitiendo compararlo y modificarlo (`QImage.setPixelColor(int x, int y, QColor color)`).  
+Este [método](https://github.com/Pokoi/Vispurple/wiki/%5BC%5D-LiveScreen#void-livescreenrecolor_image), recorre cada píxel del pixmap (convertido previamente a imagen) y extrae su color (`QImage.pixelColor(int x, int y)`), permitiendo compararlo y modificarlo (`QImage.setPixelColor(int x, int y, QColor color)`).  
 
 **_Resultados:_**  
 
