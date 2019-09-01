@@ -6,7 +6,7 @@ class LiveScreen : public QWidget
 
 ## Public methods:
 
-[explicit LiveScreen(QWidget* parent = nullptr](#-livescreenlivescreenqwidget-parent--nullptr)    
+[explicit LiveScreen(QWidget* parent = nullptr)](#-livescreenlivescreenqwidget-parent--nullptr)    
 [~LiveScreen() override](#livescreenlivescreen)  
 
 ## Protected methods:
