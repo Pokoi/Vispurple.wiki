@@ -5,40 +5,23 @@ class LiveScreen : public QWidget
 
 ## Public methods:
 
-```C++
-  explicit LiveScreen(QWidget* parent = nullptr
-```
-[Go](https://github.com/Pokoi/Vispurple/wiki/_new#-livescreenlivescreenqwidget-parent--nullptr)
-```C++ 
-  ~LiveScreen() override
-```
+[explicit LiveScreen(QWidget* parent = nullptr](#-livescreenlivescreenqwidget-parent--nullptr)  
+[~LiveScreen() override](#livescreenlivescreen)
 
 ## Protected methods:
-```C++
-  void resizeEvent(QResizeEvent* event) override
-```
+
+[void resizeEvent(QResizeEvent* event) override](#void-livescreenresizeeventqresizeevent-event)
+
 
 ## Private slots:
-```C++
-  void update()
-```
-```C++
-  void save_screenshot()
-```
-```C++
-  void toggle_recolor()
-```
+[void update()](#void-livescreenupdate)
+[void save_screenshot()](#void-livescreensave_screenshot)
+void toggle_recolor()
 
 ## Private methods:
-```C++
-  void resize_livescreen_label()
-```
-```C++
-  void capture_screen()
-```
-```C++
-  void recolor_image()
-```
+[void resize_livescreen_label()](#void-livescreenresize_livescreen_label)
+[void capture_screen()](#void-livescreencapture_screen)
+[void recolor_image()](#void-livescreenrecolor_image)
 
 ***
 # Descripción:  
