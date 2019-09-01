@@ -5,7 +5,7 @@ Tiempo total de desarrollo: 7h
 
 _Fecha:_ 2019.09.01  
 _Tiempo invertido:_ 3h = 1h desarrollo + 2h documentación   
-_Task:_ https://gist.github.com/PurpleBooth/109311bb0361f32d87a2  
+_Task:_ https://github.com/users/Pokoi/projects/1#card-25443658   
 
 **_Resumen:_**   
 Se ha añadido la funcionalidad de reconocimiento del color de cada píxel de la pantalla y poder modificarlo si así lo desea el usuario.
