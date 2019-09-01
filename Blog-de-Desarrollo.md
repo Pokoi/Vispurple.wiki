@@ -39,3 +39,7 @@ Este método, recorre cada píxel del pixmap (convertido previamente a imagen) y
 
 Se aprecia un problema con la tolerancia del color, de manera que en algunos lugares en los que se añade una sombra de superposición de ventanas o gradientes no se aplica correctamente la modificación de color. Para corregirlo se propone realizar interpolaciones o añadir un margen de tolerancia. 
 Se ha añadido una nueva card en el dashboard sobre ello (https://github.com/users/Pokoi/projects/1#card-25881554).
+
+**_Fuentes consultadas:_**   
+https://doc.qt.io/qt-5/qimage.html -> Documentación oficial de Qt QImage Class
+https://www.qtcentre.org/threads/48211-How-to-change-QPixmap-color-from-black-to-red?p=300215#post300215 -> Foro de Qt. 
