@@ -1,4 +1,6 @@
-Vispurple © Pokoidev 2019 
+
+| Vispurple © Pokoidev 2019 | Contact: hello@pokoidev.com |
+| --- | --- |
+
 ***
 
-Contact: hello@pokoidev.com
