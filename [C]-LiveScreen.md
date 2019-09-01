@@ -2,10 +2,11 @@
 class LiveScreen : public QWidget
 ```
 ***
+# Directorio: 
 
 ## Public methods:
 
-[explicit LiveScreen(QWidget* parent = nullptr](#-livescreenlivescreenqwidget-parent--nullptr    
+[explicit LiveScreen(QWidget* parent = nullptr](#-livescreenlivescreenqwidget-parent--nullptr)    
 [~LiveScreen() override](#livescreenlivescreen)  
 
 ## Protected methods:
