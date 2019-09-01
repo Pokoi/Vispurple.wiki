@@ -198,4 +198,4 @@ void LiveScreen::recolor_image()
 
     original_pixmap = QPixmap::fromImage(tmp);
 }
-´´´
+```
