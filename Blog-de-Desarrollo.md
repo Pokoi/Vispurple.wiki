@@ -1,18 +1,16 @@
-# Blog de Desarrollo de Vispurple
-***
-Tiempo total de desarrollo: 5h
+Tiempo total de desarrollo: 7h
 ***
 
 ### Modificación de colores
 
 _Fecha:_ 2019.09.01  
-_Tiempo invertido:_ 1h  
+_Tiempo invertido:_ 3h = 1h desarrollo + 2h documentación   
 _Task:_ https://gist.github.com/PurpleBooth/109311bb0361f32d87a2  
 
-_Resumen:_  
+**_Resumen:_**   
 Se ha añadido la funcionalidad de reconocimiento del color de cada píxel de la pantalla y poder modificarlo si así lo desea el usuario.
 
-_Metodología:_  
+**_Metodología:_**  
 Se han añadido los métodos: 
 ```c++ 
 private:
@@ -29,4 +27,15 @@ private:
 ```
 
 Este checkbox, cuya estado de activación está ligada al booleano, posibilita activar la funcionalidad del método `void recolor_image()`.
-Este método, recorre cada píxel del pixmap (convertido previamente a imagen) y extrae su color (`QImage.pixelColor(int x, int y)`), permitiendo compararlo y modificarlo (`QImage.setPixelColor(int x, int y, QColor color)`).
+Este método, recorre cada píxel del pixmap (convertido previamente a imagen) y extrae su color (`QImage.pixelColor(int x, int y)`), permitiendo compararlo y modificarlo (`QImage.setPixelColor(int x, int y, QColor color)`).  
+
+**_Resultados:_**  
+
+![Opción de recoloreado desactivada.](https://github.com/Pokoi/Qt_ScreenLiveTest/blob/master/wiki_images/20190901_recolor_false.jp2)
+*Imagen con la opción de recoloreado desactivada*
+
+![Opción de recoloreado activada. Los colores blancos pasan a pintarse rojos.](https://github.com/Pokoi/Qt_ScreenLiveTest/blob/master/wiki_images/20190901_recolor_true.jp2)
+*Imagen con la opción de recoloreado activada*
+
+Se aprecia un problema con la tolerancia del color, de manera que en algunos lugares en los que se añade una sombra de superposición de ventanas o gradientes no se aplica correctamente la modificación de color. Para corregirlo se propone realizar interpolaciones o añadir un margen de tolerancia. 
+Se ha añadido una nueva card en el dashboard sobre ello (https://github.com/users/Pokoi/projects/1#card-25881554).
