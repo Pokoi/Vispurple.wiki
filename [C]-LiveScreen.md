@@ -5,23 +5,23 @@ class LiveScreen : public QWidget
 
 ## Public methods:
 
-[explicit LiveScreen(QWidget* parent = nullptr](#-livescreenlivescreenqwidget-parent--nullptr)  
-[~LiveScreen() override](#livescreenlivescreen)
+[explicit LiveScreen(QWidget* parent = nullptr](#-livescreenlivescreenqwidget-parent--nullptr    
+[~LiveScreen() override](#livescreenlivescreen)  
 
 ## Protected methods:
 
-[void resizeEvent(QResizeEvent* event) override](#void-livescreenresizeeventqresizeevent-event)
+[void resizeEvent(QResizeEvent* event) override](#void-livescreenresizeeventqresizeevent-event)  
 
 
 ## Private slots:
-[void update()](#void-livescreenupdate)
-[void save_screenshot()](#void-livescreensave_screenshot)
-void toggle_recolor()
+[void update()](#void-livescreenupdate)  
+[void save_screenshot()](#void-livescreensave_screenshot)  
+void toggle_recolor()  
 
 ## Private methods:
-[void resize_livescreen_label()](#void-livescreenresize_livescreen_label)
-[void capture_screen()](#void-livescreencapture_screen)
-[void recolor_image()](#void-livescreenrecolor_image)
+[void resize_livescreen_label()](#void-livescreenresize_livescreen_label)  
+[void capture_screen()](#void-livescreencapture_screen)  
+[void recolor_image()](#void-livescreenrecolor_image)  
 
 ***
 # Descripción:  
