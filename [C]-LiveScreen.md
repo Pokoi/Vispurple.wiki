@@ -2,7 +2,7 @@
 class LiveScreen : public QWidget
 ```
 ***
-# Directorio: 
+# Index: 
 
 ## Public methods:
 
@@ -25,15 +25,15 @@ void toggle_recolor()
 [void recolor_image()](#void-livescreenrecolor_image)  
 
 ***
-# Descripción:  
+# Explanation:  
 
-La clase LiveScreen maneja todo lo relativo a la captura y modificación de píxeles en pantalla.  
+LiveScreen class manages the screen pixels' capture and modification.  
 
 ***
 ### ` LiveScreen::LiveScreen(QWidget* parent = nullptr)`
-El método constructor de la clase crea los elementos de interfaz y los organiza en la ventana. 
-Al crear los elementos de interfaz establece sus conexiones signal-slot. 
-Además establece un timer para ejecutar su método `void update()` a 60 fps. 
+The constructor method creates the UI elements and organize them into the window.
+When the UI elements are created, the method also assign the signal-slot connections.
+Furthermore initializes the timer for the 60 times per second execution of the `void update()`method.
 
 ```C++
  LiveScreen::LiveScreen(QWidget *parent) :
@@ -84,7 +84,7 @@ Además establece un timer para ejecutar su método `void update()` a 60 fps.
  
 ***
 ### `LiveScreen::~LiveScreen()`  
-El método destructor de la clase.
+Destructor method.
 
 ```C++ 
   LiveScreen::~LiveScreen()
@@ -95,7 +95,7 @@ El método destructor de la clase.
 
 ***
 ### `void LiveScreen::resizeEvent(QResizeEvent* event)`   
-Este método, llamado cada vez que se redimensiona la ventana, evalúa si es necesario modificar y adaptar la escala de la previsualización de la captura de la pantalla conforme a la nueva dimensión de la ventana. 
+This method, called every time the window is resized, evaluates if it is necessary to modify the scale of the screen capture preview.
 
 ```C++
   void LiveScreen::resizeEvent(QResizeEvent* event)
@@ -110,7 +110,8 @@ Este método, llamado cada vez que se redimensiona la ventana, evalúa si es nec
 *** 
 ### `void LiveScreen::update()`  
 
-Este método, ejecutado 60 veces cada segundo, llama a los diferentes métodos necesarios para el funcionamiento fluido de la captura y modificación de los píxeles en pantalla.
+This method, being executed 60 times per second, calls every method needed for the screen pixels' capture and modification.
+
 
 ```C++
 void LiveScreen::update()
@@ -125,7 +126,7 @@ void LiveScreen::update()
 
 ***
 ### `void LiveScreen::save_screenshot()`  
-Este método permite guardar la previsualización actual como imagen en diferentes formatos.
+This method allows to save the current preview as a screenshot image in different formats.
 
 ```C++
 void LiveScreen::save_screenshot()
@@ -161,7 +162,7 @@ void LiveScreen::save_screenshot()
 
 ***
 ### `void LiveScreen::resize_livescreen_label()`  
-Método que modifica la escala de la previsualización de la pantalla.
+Method that modify the screen capture preview scale.
 
 ```C++
 void LiveScreen::resize_livescreen_label()
@@ -172,7 +173,7 @@ void LiveScreen::resize_livescreen_label()
 
 ***
 ### `void LiveScreen::capture_screen()`  
-Método que pasa la pantalla principal a un mapa de píxeles.
+Method that converts the main screen into a pixel map.
 
 ```C++
 void LiveScreen::capture_screen()
@@ -182,7 +183,7 @@ void LiveScreen::capture_screen()
 ```
 ***
 ### `void LiveScreen::recolor_image()`  
-Método que modifica los píxeles de un determinado color en otro determinado color de manera estricta.
+Method that modify a certain color pixel into another certain color in a strict way.
 
 ```C++
 void LiveScreen::recolor_image()
