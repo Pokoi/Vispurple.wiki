@@ -1,7 +1,53 @@
 ![vispurple banner](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/vispurple_banner.png)
 
-Tiempo total de desarrollo: 7h
+Tiempo total de desarrollo: 26h
 ***
+
+
+### Refactorización clases y creación de componentes
+
+_Fecha:_ 2019.09.16  
+_Tiempo invertido:_ 10h = 10h desarrollo (en desarrollo)   
+_Task:_ https://github.com/users/Pokoi/projects/1#card-26513607  
+
+**_Resumen:_**   
+Modificar la clase LiveScreen creando nuevos componentes auxiliares: screenpreview, recolor e interface
+
+**_Metodología:_**  
+
+`En proceso` 
+
+**_Resultados:_**  
+
+`En proceso` 
+
+**_Fuentes consultadas:_**   
+
+`None`
+
+### Branding Vispurple
+
+_Fecha:_ 2019.09.04  
+_Tiempo invertido:_ 9h = 8h desarrollo + 1h documentación     
+_Task:_ https://github.com/users/Pokoi/projects/1#card-25899212  
+
+**_Resumen:_**   
+Generación del branding de la aplicación.  
+
+**_Metodología:_**  
+
+El proceso de creación del nombre "Vispurple" proviene de un proceso de investigación en la fisiología visual.  
+"Vispurple" proviene de _visual purple_, nombre común que recibe la _rhodopsin_ (o _rodopsina_ en castellano), la proteína sensible a la luz que se encuentra en los bastones de la retina y cuya degradación posibilita la percepción de la luz.  
+
+Los colores corporativos también proceden de dicho nombre, siendo el principal color el morado aplicado sobre fondo negro para facilitar la accesibilidad. En todas las aplicaciones sobre fondo blanco se usarán las versiones en negro en vez de en morado.  
+
+**_Resultados:_**  
+
+`Pendiente de actualizar las imágenes` 
+
+**_Fuentes consultadas:_**   
+
+Guyton, A.C.& Hall, J.E. (2011). "Tratado de Fisiología médica". 12ª Edición. Interamericana-McGraw-Hill. Madrid.
 
 ### Modificación de colores
 
