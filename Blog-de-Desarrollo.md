@@ -1,13 +1,13 @@
 ![vispurple banner](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/vispurple_banner.png)
 
-Tiempo total de desarrollo: 32h
+Tiempo total de desarrollo: 36h
 ***
 
 
 ### Refactorización clases y creación de componentes
 
-_Fecha:_ 2019.09.16  
-_Tiempo invertido:_ 16h = 16h desarrollo (en desarrollo)   
+_Fecha:_ 2019.10.01  
+_Tiempo invertido:_ 20h = 20h desarrollo (en desarrollo)   
 _Task:_ https://github.com/users/Pokoi/projects/1#card-26513607  
 
 **_Resumen:_**   
