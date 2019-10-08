@@ -7,7 +7,7 @@ Tiempo total de desarrollo: 36h
 ### Refactorización clases y creación de componentes
 
 _Fecha:_ 2019.10.01  
-_Tiempo invertido:_ 20h = 20h desarrollo (en desarrollo)   
+_Tiempo invertido:_ 24h = 24h desarrollo    
 _Task:_ https://github.com/users/Pokoi/projects/1#card-26513607  
 
 **_Resumen:_**   
@@ -15,11 +15,11 @@ Modificar la clase LiveScreen creando nuevos componentes auxiliares: screenprevi
 
 **_Metodología:_**  
 
-`En proceso` 
+Se han modificado la estructura del proyecto a una estructura basada en programación estructurada, generando una lista de punteros a aquellas funciones subscritas por medio de la interacción del usuario con la interfaz de la aplicación.  
 
 **_Resultados:_**  
 
-`En proceso` 
+Se plantea usar un Modelo Vista Controlador ([Model View Controller [Wikipedia]](https://en.wikipedia.org/wiki/Model–view–controller)) en la siguiente actualización del proyecto, ya que el modelo actual no es óptimo. 
 
 **_Fuentes consultadas:_**   
 
