@@ -1,1 +1,1 @@
-![](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/vispurple_icon_black.png)
+ 
