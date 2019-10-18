@@ -1,10 +1,87 @@
 ![vispurple banner](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/vispurple_banner.png)
 
-Tiempo total de desarrollo: 40h
+Tiempo total de desarrollo: 44h  
+Desarrolladores del proyecto: [Jesús Villar ](https://github.com/Pokoi)
+
+***
+## Cronología de entradas:  
+
+[1 de septiembre de 2019 | Modificación de colores](#_1)  
+[4 de septiembre de 2019 | Branding Vispurple](#_2)  
+[1 de octubre de 2019 | Refactorización clases y creación de componentes](#_3)  
+[7 de octubre de 2019 | Análisis de requisitos funcionales](#_4)  
+
 ***
 
 
-### Refactorización clases y creación de componentes
+### Análisis de requisitos funcionales <a name="_4"></a>
+
+_Fecha:_ 2019.10.07  
+_Tiempo invertido:_ 4h = 4h documentación    
+_Task:_ https://github.com/Pokoi/Vispurple/issues/1#issue-504722013  
+
+**_Resumen:_**   
+Elaboración de documento de requisitos funcionales.
+
+**_Metodología:_**  
+
+Tras una tutoría con el tutor del proyecto, Ángel Luis Rodríguez Ballesteros, se ha procedido a elaborar un documento explicativo con los requisitos funcionales de la aplicación así como unos mock-ups explicativos de la interfaz.  
+
+**_Resultados:_**  
+
+Se ha detallado en un documento los siguientes requisitos:  
+    
+_Visualización en tiempo real del escritorio_
+* Opciones de selección entre los monitores activos del ordenador del usuario
+* Opciones de selección entre las ventanas activas en ese monitor (incluyendo una opción fullscreen para el monitor entero)
+* Opciones de selección de tasa de refresco en frames por segundo de la previsualización (30 fps - 60 fps - 90 fps - 120 fps - sin límite)
+* Visualización de un área de previsualización del área seleccionada
+* Opciones de ​desanclar y ​anclar el área de previsualización a la ventana principal, permitiendo extender esa nueva ventana desanclada a pantalla completa
+
+_Filtros parametrizables_  
+* Presentación de filtros predeterminados
+* * Alto contraste
+* * Simulación bajo contraste
+* * Escala de grises
+* * Colores invertidos
+* * Desenfoque
+* * Simulación protanopia
+* * Contrarresto protanopia
+* * Simulación deuteranopia
+* * Contrarresto deuteranopia
+* * Simulación tritanopia
+* * Contrarresto tritanopia
+* * Simulación monocromatismo rojo
+* * Contrarresto monocromatismo rojo
+* * Simulación monocromatismo verde
+* * Contrarresto monocromatismo verde
+* * Simulación monocromatismo azul
+* * Contrarresto monocromatismo azul
+* Modificación de los parámetros de los filtros predeterminados
+* Creación de nuevos filtros en base a los predeterminados
+* Guardado automático de los filtros como un archivo de texto plano o xml en una carpeta de archivos locales  
+* Carga de filtros creados por otros usuarios cargando archivos de texto plano o xml
+* Combinación de varios filtros como filtros activos
+* Aplicación de los filtros activos al área de previsualización
+
+_Screenshot modificada_  
+* Guardar una screenshot de la previsualización con los filtros activos como imagen
+* Determinar nombre de la imagen
+* Determinar ruta de la imagen
+* Determinar formato de la imagen
+
+
+Las simulaciones de la interfaz de la aplicación resultarían: 
+   
+![Screenshot](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/Recurso%204%402x.png) 
+![Screenshot](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/Recurso%205%402x.png)
+![Screenshot](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/Recurso%206%402x.png)
+
+**_Fuentes consultadas:_**   
+
+`None`
+
+### Refactorización clases y creación de componentes <a name="_3"></a>
 
 _Fecha:_ 2019.10.01  
 _Tiempo invertido:_ 24h = 24h desarrollo    
@@ -25,7 +102,7 @@ Se plantea usar un Modelo Vista Controlador ([Model View Controller [Wikipedia]]
 
 `None`
 
-### Branding Vispurple
+### Branding Vispurple <a name="_2"></a>
 
 _Fecha:_ 2019.09.04  
 _Tiempo invertido:_ 9h = 8h desarrollo + 1h documentación     
@@ -49,7 +126,7 @@ Los colores corporativos también proceden de dicho nombre, siendo el principal 
 
 Guyton, A.C.& Hall, J.E. (2011). "Tratado de Fisiología médica". 12ª Edición. Interamericana-McGraw-Hill. Madrid.
 
-### Modificación de colores
+### Modificación de colores <a name="_1"></a>
 
 _Fecha:_ 2019.09.01  
 _Tiempo invertido:_ 3h = 1h desarrollo + 2h documentación   
