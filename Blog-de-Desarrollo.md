@@ -6,10 +6,13 @@ Desarrolladores del proyecto: [Jesús Villar ](https://github.com/Pokoi)
 ***
 ## Cronología de entradas:  
 
-[1 de septiembre de 2019 | Modificación de colores](#_1)  
-[4 de septiembre de 2019 | Branding Vispurple](#_2)  
-[1 de octubre de 2019 | Refactorización clases y creación de componentes](#_3)  
-[7 de octubre de 2019 | Análisis de requisitos funcionales](#_4)  
+· [1 de septiembre de 2019 | Modificación de colores](#_1)  
+|  
+· [4 de septiembre de 2019 | Branding Vispurple](#_2)  
+|  
+· [1 de octubre de 2019 | Refactorización clases y creación de componentes](#_3)  
+|  
+· [7 de octubre de 2019 | Análisis de requisitos funcionales](#_4)  
 
 ***
 
