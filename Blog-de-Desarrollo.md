@@ -1,6 +1,6 @@
 ![vispurple banner](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/vispurple_banner.png)
 
-Tiempo total de desarrollo: 44h  
+Tiempo total de desarrollo: 46h  
 Desarrolladores del proyecto: [Jesús Villar ](https://github.com/Pokoi)
 
 ***
@@ -13,10 +13,69 @@ Desarrolladores del proyecto: [Jesús Villar ](https://github.com/Pokoi)
 · [1 de octubre de 2019 | Refactorización clases y creación de componentes](#_3)  
 |  
 · [7 de octubre de 2019 | Análisis de requisitos funcionales](#_4)  
+|  
+· [22 de octubre de 2019 | Revisión de los requisitos funcionales](#_5)  
+
 
 ***
 
 
+### Revisión de los requisitos funcionales <a name="_5"></a>
+
+_Fecha:_ 2019.10.22  
+_Tiempo invertido:_ 2h = 2h documentación    
+_Task:_ https://github.com/Pokoi/Vispurple/issues/2 
+
+**_Resumen:_**   
+Revisión del documento de requisitos funcionales.
+
+**_Metodología:_**  
+
+Tras presentar el documento de requisitos funcionales, se ha procedido a revisar algunos conceptos que no quedaban los suficientemente claros o bien explicados.   
+
+**_Resultados:_**  
+
+Se ha detallado en un documento los siguientes requisitos:  
+
+_Filtros parametrizables_  
+* Las modificaciones de la área de previsualización se realizan mediante la aplicación de un filtro cada vez
+* Un filtro está compuesto por una o por la unión de varias Unidades de Modificación.
+* El orden de aplicación de las Unidades de Modificación que componen un filtro se realizará de manera descendente.
+* La cantidad de Unidades de Modificación es fija. Para añadir nuevas unidades de modificación se debe modificar el código base del proyecto.
+* Cada Unidad de Modificación está compuesta por una Operación y un Parámetro.
+* Las operaciones son las que dan nombre a las modificaciones y son acciones concretas de edición. Por ejemplo: saturación de la imagen.
+* Los parámetros permiten personalizar el grado de afectación de dicha operación. Por ejemplo: un parámetro del “5%” en la operación “saturación de la imagen” baja la saturación al 5%.  
+* Existen unos filtros predeterminados
+* * Alto contraste
+* * Simulación bajo contraste
+* * Escala de grises
+* * Colores invertidos
+* * Desenfoque
+* * Simulación protanopia
+* * Contrarresto protanopia
+* * Simulación deuteranopia
+* * Contrarresto deuteranopia
+* * Simulación tritanopia
+* * Contrarresto tritanopia
+* * Simulación monocromatismo rojo
+* * Contrarresto monocromatismo rojo
+* * Simulación monocromatismo verde
+* * Contrarresto monocromatismo verde
+* * Simulación monocromatismo azul
+* * Contrarresto monocromatismo azul
+* Que se pueden personalizar por el usuario alterando sus Unidades de Modificación.
+* Se permite guardar la personalización de los filtros predeterminados como filtros nuevos.
+* Se permite la creación de filtros propios mediante la combinación de Unidades de Modificación y guardar dicha combinación como un filtro nuevo.
+* El guardado de los filtros se realiza como un archivo de texto plano o xml en una carpeta de archivos locales
+* Se pueden cargar filtros creados por otros usuarios cargando los archivos de texto plano o xml
+
+
+**_Fuentes consultadas:_**   
+
+`None`
+
+
+***
 ### Análisis de requisitos funcionales <a name="_4"></a>
 
 _Fecha:_ 2019.10.07  
@@ -84,6 +143,8 @@ Las simulaciones de la interfaz de la aplicación resultarían:
 
 `None`
 
+
+***
 ### Refactorización clases y creación de componentes <a name="_3"></a>
 
 _Fecha:_ 2019.10.01  
@@ -105,6 +166,8 @@ Se plantea usar un Modelo Vista Controlador ([Model View Controller [Wikipedia]]
 
 `None`
 
+
+***
 ### Branding Vispurple <a name="_2"></a>
 
 _Fecha:_ 2019.09.04  
@@ -129,6 +192,8 @@ Los colores corporativos también proceden de dicho nombre, siendo el principal 
 
 Guyton, A.C.& Hall, J.E. (2011). "Tratado de Fisiología médica". 12ª Edición. Interamericana-McGraw-Hill. Madrid.
 
+
+***
 ### Modificación de colores <a name="_1"></a>
 
 _Fecha:_ 2019.09.01  
