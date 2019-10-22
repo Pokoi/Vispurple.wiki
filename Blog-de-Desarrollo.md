@@ -87,7 +87,7 @@ Elaboración de documento de requisitos funcionales.
 
 **_Metodología:_**  
 
-Tras una tutoría con el tutor del proyecto, Ángel Luis Rodríguez Ballesteros, se ha procedido a elaborar un documento explicativo con los requisitos funcionales de la aplicación así como unos mock-ups explicativos de la interfaz.  
+Tras una tutoría con el tutor del proyecto, Ángel Rodríguez Ballesteros, se ha procedido a elaborar un documento explicativo con los requisitos funcionales de la aplicación así como unos mock-ups explicativos de la interfaz.  
 
 **_Resultados:_**  
 
