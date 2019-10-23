@@ -1,6 +1,6 @@
 ![vispurple banner](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/vispurple_banner.png)
 
-Tiempo total de desarrollo: 46h  
+Tiempo total de desarrollo: 47h  
 Desarrolladores del proyecto: [Jesús Villar ](https://github.com/Pokoi)
 
 ***
@@ -15,6 +15,42 @@ Desarrolladores del proyecto: [Jesús Villar ](https://github.com/Pokoi)
 · [7 de octubre de 2019 | Análisis de requisitos funcionales](#_4)  
 |  
 · [22 de octubre de 2019 | Revisión de los requisitos funcionales](#_5)  
+|  
+· [23 de octubre de 2019 | Modificación de diseño de aplicación](#_6)  
+
+
+***
+
+
+### Modificación diseño de aplicación <a name="_6"></a>
+
+_Fecha:_ 2019.10.23  
+_Tiempo invertido:_ 1h = 1h documentación    
+_Task:_ https://github.com/Pokoi/Vispurple/issues/3 
+
+**_Resumen:_**   
+Modificación del diseño de la aplicación en relación a la configuración actual de los requisitos funcionales.
+
+**_Metodología:_**  
+
+Tras modificar los requisitos funcionales, era necesario re-diseñar algunos conceptos de la interfaz de la aplicación. La vista afectada era la relativa a los ajustes de filtro. 
+
+**_Resultados:_**  
+
+En estas dos imágenes se muestran los cambios realizados:  
+  
+Antes:  
+![Screenshot](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/Recurso%205%402x.png) 
+Después:    
+![Screenshot](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/Recurso%207%402x.png) 
+
+
+El nuevo diseño incorpora la nueva nomenclatura, la elección de un único filtro activable y la posibilidad de ordenar las unidades de modificación.  
+
+**_Fuentes consultadas:_**   
+
+`None`
+
 
 
 ***
