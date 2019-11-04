@@ -1,6 +1,6 @@
 ![vispurple banner](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/vispurple_banner.png)
 
-Tiempo total de desarrollo: 47h  
+Tiempo total de desarrollo: 49.5h  
 Desarrolladores del proyecto: [Jesús Villar ](https://github.com/Pokoi)
 
 ***
@@ -16,11 +16,90 @@ Desarrolladores del proyecto: [Jesús Villar ](https://github.com/Pokoi)
 |  
 · [22 de octubre de 2019 | Revisión de los requisitos funcionales](#_5)  
 |  
-· [23 de octubre de 2019 | Modificación de diseño de aplicación](#_6)  
+· [23 de octubre de 2019 | Modificación de diseño de aplicación](#_6)   
+|  
+· [4 de noviembre de 2019 | Análisis funcionales centrados en usuarios](#_7)   
 
 
 ***
 
+
+### Modificación diseño de aplicación <a name="_7"></a>
+
+_Fecha:_ 2019.11.04  
+_Tiempo invertido:_ 2.5h = 2.5h documentación    
+_Task:_ https://github.com/Pokoi/Vispurple/issues/7 
+
+**_Resumen:_**   
+Modificación de los requisitos funcionales centrándolos en los posibles usuarios.
+
+**_Metodología:_**  
+
+Tras presentar el documento de requisitos funcionales, se ha procedido a revisar los requisitos centrándolos en los posibles usuarios a los que va dirigida la aplicación.     
+
+**_Resultados:_**  
+
+Se han actualizado los requisitos resultando:  
+  
+1 Generación y modificación de filtros visuales  
+* El usuario puede seleccionar todas las ventanas y el escritorio de un monitor (pantalla completa) o una ventana individual que vaya a ser renderizada en la región de previsualización.
+* El usuario visualiza una lista con los filtros preexistentes entre los cuales puede elegir cuál quiere editar. Un filtro está compuesto por una o por la unión de varias Unidades de Modificación. Cada Unidad de Modificación está compuesta por una Operación y un Parámetro. Las operaciones son las que dan nombre a las modificaciones y son acciones concretas de edición. Por ejemplo: saturación de la imagen. Los parámetros permiten personalizar el grado de afectación de dicha operación. Por ejemplo: un parámetro del “5%” en la operación “saturación de la imagen” baja la saturación al 5%. 
+* Los filtros predeterminados son: 
+* * Alto contraste
+* * Simulación bajo contraste
+* * Escala de grises
+* * Colores invertidos
+* * Desenfoque
+* * Simulación protanopia
+* * Contrarresto protanopia
+* * Simulación deuteranopia
+* * Contrarresto deuteranopia
+* * Simulación tritanopia
+* * Contrarresto tritanopia
+* * Simulación monocromatismo rojo
+* * Contrarresto monocromatismo rojo
+* * Simulación monocromatismo verde
+* * Contrarresto monocromatismo verde
+* * Simulación monocromatismo azul
+* * Contrarresto monocromatismo azul
+* Al seleccionar un filtro, se muestran las Unidades de Modificación de ese filtro y dicho filtro se aplica a la región de previsualización para observar su efecto.
+* En la lista de las Unidades de Modificación, el usuario puede modificar el orden de aplicación de las mismas arrastrandolas creando un orden descendente. 
+* El usuario también puede modificar los parámetros de las operaciones. Esta modificación se realiza arrastrando un slider y/o escribiendo el número deseado en su casilla correspondiente. 
+* La cantidad de Unidades de Modificación es fija. Para añadir nuevas unidades de modificación se debe modificar el código base del proyecto.
+* El usuario puede crear nuevos filtros guardando las alteraciones que ha realizado sobre las Unidades de Modificación. Al guardarlos deberá dotar al filtro resultante de un nuevo nombre, siendo por defecto “[Nombre del filtro del que procede]_modification”. 
+* El guardado de los filtros se realiza como un archivo de texto plano o xml en una carpeta de archivos locales
+* El usuario puede cargar filtros creados por otros usuarios cargando los archivos de texto plano o xml. 
+* La lista de filtros preexistentes se actualiza al cargar un nuevo filtro o guardar un filtro nuevo.
+* El usuario puede guardar una captura de la región de previsualización como imagen. Al guardar la captura, el usuario deberá darle un nombre a la captura (por defecto tendrá el nombre “untitled”), su formato (por defecto será “.jpeg”) y su ruta de destino (por defecto será la carpeta donde esté el ejecutable de la aplicación). 
+* Al elegir el formato de imagen se abrirá un desplegable con los formatos de imagen. 
+* Al elegir su ruta de destino se abrirá un nuevo explorador de archivos donde el usuario puede navegar hasta situarse donde se quiera guardar la captura.    
+  
+2 Análisis de accesibilidad visual 
+* El usuario puede seleccionar todas las ventanas y el escritorio de un monitor (pantalla completa) o una ventana individual que vaya a ser renderizada en la región de previsualización.
+* El usuario puede trazar una selección en la región de previsualización. El trazo de selección sigue la posición del ratón, dentro de los márgenes de la región de previsualización, al mantener pulsado el botón izquierdo del ratón. 
+* Una vez terminada la selección, el usuario puede visualizar los índices de accesibilidad con los colores contiguos, mostrándose en una tabla, así como un check indicando si es o no accesible según las diferentes patologías expuestas. 
+* Las patologías expuestas son:  
+* * Daltonismo ( protanopia, deuteranopia, tritanopia y monocromismo)
+* * Visión de bajo contraste    
+
+3 Corrección visual de videojuegos para jugadores con patologías visuales
+* El usuario puede seleccionar todas las ventanas y el escritorio de un monitor (pantalla completa) o una ventana individual.
+* La lista de ventanas activas y monitores se actualizan al elegirlas.
+* El usuario selecciona la tasa de refresco en frames por segundo de la ventana de adaptación  (30 fps - 60 fps - 90 fps - 120 fps - sin límite). El valor por defecto está por decidir. Se muestra al usuario un aviso de que la tasa de refresco puede afectar al rendimiento del juego.
+* El usuario puede elegir qué filtro aplicar entre los existentes. Los filtros existentes están definidos por aquellos predeterminados de la aplicación (véase la lista expuesta en el punto 1 de este mismo apartado).
+* El usuario elige cuándo comenzar la corrección visual mediante un botón de activación.
+* Al comenzar la corrección visual se crea una nueva ventana con la imagen corregida. Esta ventana es arrastrable y escalable, modificando su posición y tamaño.
+* Una vez comenzada la adaptación el usuario puede cambiar el filtro y la ventana a la que se le aplica, actualizándose automáticamente en la ventana de la adaptación. 
+* Al cerrarse la ventana sobre la que se está haciendo la modificación se cierra automáticamente la ventana de adaptación. 
+ 
+
+**_Fuentes consultadas:_**   
+
+`None`
+
+
+
+***
 
 ### Modificación diseño de aplicación <a name="_6"></a>
 
