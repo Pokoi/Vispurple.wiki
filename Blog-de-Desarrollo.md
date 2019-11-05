@@ -19,6 +19,38 @@ Desarrolladores del proyecto: [Jesús Villar ](https://github.com/Pokoi)
 · [23 de octubre de 2019 | Modificación de diseño de aplicación](#_6)   
 |  
 · [4 de noviembre de 2019 | Análisis funcionales centrados en usuarios](#_7)   
+|  
+· [5 de noviembre de 2019 | Rediseño de la aplicación centrado en usuarios](#_8)     
+
+
+***
+
+### Rediseño de la aplicación centrado en usuarios <a name="_8"></a>
+
+_Fecha:_ 2019.11.05  
+_Tiempo invertido:_ 4h = 4h documentación    
+_Task:_ https://github.com/Pokoi/Vispurple/issues/8 
+
+**_Resumen:_**   
+Rediseño de la aplicación, orientándolo en los requisitos centrados en los usuarios según la configuración actual de los requisitos funcionales.
+
+**_Metodología:_**  
+
+Tras modificar los requisitos funcionales, era necesario re-diseñar algunos conceptos de la interfaz de la aplicación.  
+
+**_Resultados:_**  
+
+En estas imágenes se muestran los cambios realizados:  
+    
+![Screenshot](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/Recurso%208%402x.png)   
+![Screenshot](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/Recurso%209%402x.png)  
+![Screenshot](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/Recurso%2010%402x.png)  
+
+
+**_Fuentes consultadas:_**   
+
+`None`
+
 
 
 ***
