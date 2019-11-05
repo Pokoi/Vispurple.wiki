@@ -1,6 +1,6 @@
 ![vispurple banner](https://github.com/Pokoi/Vispurple/blob/master/wiki_images/vispurple_banner.png)
 
-Tiempo total de desarrollo: 49.5h  
+Tiempo total de desarrollo: 53.5h  
 Desarrolladores del proyecto: [Jesús Villar ](https://github.com/Pokoi)
 
 ***
